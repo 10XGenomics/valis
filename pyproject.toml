@@ -41,7 +41,7 @@ dependencies = [
     "torchvision<1.0.0,>=0.20.1",
     "openpyxl<4.0.0,>=3.1.5",
     "simpleitk<3.0.0,>=2.4.1",
-    "lxml>=5.4.0",
+    "lxml>=6.1.0",
     "pyvips>2.2.1",
     "torch>=2.7.1",
 ]
